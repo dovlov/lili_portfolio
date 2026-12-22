@@ -85,7 +85,7 @@ const IMAGES = [
             "by step instructions, with accompanying directions produced via an integrated map API, " +
             "to help Users accomplish their request or meet their goal.",
     },
-    {
+ /* {
         src: "goodr.png",
         label: "goodr – UX MANAGEMENT",
         description:
@@ -93,7 +93,7 @@ const IMAGES = [
             "My main focus at the company has been conversion rate optimization via UX changes.  " +
             "I lead a team of Designers and Developers who help me execute against my hypotheses. " +
             "IMPACT: A/B tests I've conducted have resulted in significant lifts in CVR & compounding revenue gains YoY.",
-    },
+    }, */
     {
         src: "alphagro.jpg",
         label: "ALPHAGRO",
